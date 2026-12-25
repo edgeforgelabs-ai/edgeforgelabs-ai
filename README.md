@@ -1,6 +1,6 @@
-<img src="edgeforgelabs.svg" width="84" height="84" align="right" alt="">
-
 # EdgeForgeLabs
+
+<img src="edgeforgelabs.svg" width="64" height="64" align="right" alt="">
 
 **OpenBMC development and firmware support for AI servers**
 
